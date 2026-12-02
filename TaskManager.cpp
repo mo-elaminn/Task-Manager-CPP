@@ -24,8 +24,7 @@ class Task{
         cout << "id:      " << id << "\n";
         cout << "status:  " << (done?"done":"not done") << "\n";
 	cout << "============================\n\n";
-    }
-    void setId(int ID) {id = ID;}
+	}
     void setPriority(int pr) {priority = pr;}
     void setName(string nam) {name = nam;}
     void setDone(bool don) {done = don;}
